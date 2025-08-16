@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link"; // 👈 追加
 import styles from "./page.module.css";
 
 export default function Home() {
@@ -18,6 +19,12 @@ export default function Home() {
             Get started by editing <code>src/app/page.tsx</code>.
           </li>
           <li>Save and see your changes instantly.</li>
+          <li>
+            {/* 👇 アプリへのリンクを追加 */}
+            <Link href="/apps/day-01-calculator">
+              Day 01 – Calculator を開く
+            </Link>
+          </li>
         </ol>
 
         <div className={styles.ctas}>
